@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1",
+    "name": "Valentine's Hero Banner",
+    "type": "image",
+    "campaignId": "1",
+    "url": "/assets/valentine-hero.jpg",
+    "createdAt": "2024-01-20T10:00:00Z"
+  },
+  {
+    "id": "2",
+    "name": "Wedding Collection Lookbook",
+    "type": "pdf",
+    "campaignId": "2",
+    "url": "/assets/wedding-lookbook.pdf",
+    "createdAt": "2024-01-25T14:00:00Z"
+  },
+  {
+    "id": "3",
+    "name": "Summer Product Video",
+    "type": "video",
+    "campaignId": "3",
+    "url": "/assets/summer-video.mp4",
+    "createdAt": "2024-02-05T09:00:00Z"
+  },
+  {
+    "id": "4",
+    "name": "Instagram Story Templates",
+    "type": "image",
+    "campaignId": "1",
+    "url": "/assets/instagram-templates.zip",
+    "createdAt": "2024-01-22T11:00:00Z"
+  }
+]
